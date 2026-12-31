@@ -1,0 +1,9 @@
+# Hospedagem no Render: New > Blueprint > escolha este repositório
+services:
+  - type: web
+    name: coroa-partida
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /estado
